@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreetara Foods & Spices | Premium Quality Food Products</title>
+    <meta name="description"
+        content="Shreetara Foods & Spices pvt ltd - Delivering premium quality cornflour, flour, cheese powder, cookies, and spices from Sunakothi, Lalitpur.">
+    <!-- Google Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <span class="company-name">Shreetara <span class="accent-gold">Foods & Spices</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content container">
+            <h1 class="reveal">Pure Taste, <span class="accent-red">Premium Quality</span></h1>
+            <p class="reveal delay-1">Delivering the finest foods and spices from the heart of Sunakothi, Lalitpur.
+                Elevate your culinary experience with Shreetara.</p>
+            <div class="hero-btns reveal delay-2">
+                <a href="#products" class="btn btn-primary">Explore Products</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about section-padding">
+        <div class="container grid-2">
+            <div class="about-text" data-scroll>
+                <h2 class="section-title">About <span class="accent-red">Us</span></h2>
+                <p>Shreetara Foods & Spices pvt ltd is dedicated to providing high-quality, pure food products to our
+                    customers. Our journey began with a simple mission: to bring the authentic taste and health benefits
+                    of traditional ingredients to modern kitchens.</p>
+                <div class="vision-mission">
+                    <div class="card">
+                        <h3>Our Mission</h3>
+                        <p>To ensure every household has access to pure, unadulterated, and premium quality food
+                            ingredients.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Our Vision</h3>
+                        <p>To become a global leader in the food and spice industry, known for our commitment to quality
+                            and integrity.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image" data-scroll>
+                <!-- An aesthetic image representing the company if needed, using a generic high quality one or styled background -->
+                <div class="image-wrapper">
+                    <img src="cornflour.png" alt="Pure Cornflour">
+                    <div class="gold-border"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products section-padding gray-bg">
+        <div class="container">
+            <h2 class="section-title text-center" data-scroll>Our <span class="accent-gold">Products</span></h2>
+            <div id="product-grid" class="product-grid" data-scroll>
+                <!-- Products will be rendered dynamically using JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title text-center" data-scroll>Contact <span class="accent-red">Us</span></h2>
+            <div class="contact-wrapper grid-2">
+                <div class="contact-info" data-scroll>
+                    <div class="info-item">
+                        <i class="icon">📍</i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Sunakothi, Lalitpur, Nepal</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="icon">📞</i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+977 9860293372</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="icon">✉️</i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@shreetarafoods.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form" data-scroll>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Shreetara <span class="accent-gold">Foods & Spices</span></div>
+                <ul class="social-icons">
+                    <li><a href="#"><span class="placeholder-icon">f</span></a></li>
+                    <li><a href="#"><span class="placeholder-icon">i</span></a></li>
+                    <li><a href="#"><span class="placeholder-icon">l</span></a></li>
+                </ul>
+                <p class="copyright">&copy; 2026 Shreetara Foods & Spices pvt ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
